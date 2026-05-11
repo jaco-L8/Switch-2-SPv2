@@ -19,6 +19,7 @@
 
 ### Components Needed for 3D printed parts
  <br>
+
 | Component | Affiliate Links |
 | ------------- | ------------- |
 | Framework Hinges | [Framework](https://frame.work/products/display-hinge-kit?v=FRANFB0001&srsltid=AfmBOopJ9EJw6HXKC0FaSyZRhZyf8clR3HFSNuRGM48nQlWKyBm1zskz) |
@@ -30,6 +31,7 @@
 | Rubber feet | [Amazon](https://amzn.to/3QFV6va) |
 | Marbel-like filament | [Amazon](https://amzn.to/4vWs3n7) |
 | Black TPU filament | [Amazon](https://amzn.to/4elr1L9) |
+
  <br>
 
 <img width="4096" height="2160" alt="434640131-91bf91e8-aade-497e-bb4d-1eabcf16b371" src="https://github.com/user-attachments/assets/bbd6d396-ac88-4c80-8f8c-d6ea60ae867d" />
@@ -38,25 +40,13 @@
  <br>
 
 | Component | Affiliate Links |
-| PCB itself | [[Flatbox Mini WASD](https://www.pcbway.com/project/shareproject/Flatbox_Mini_WASD_38dac5d6.html) |
+| ------------- | ------------- |
+| PCB itself | [Flatbox Mini WASD](https://www.pcbway.com/project/shareproject/Flatbox_Mini_WASD_38dac5d6.html) |
 | 6x6x8 Tactile Push Button Switches | [Aliexpress](https://s.click.aliexpress.com/e/_ok0aIbH) |
 | Kailh Low Profile Hot-swappable PCB Socket (optional) | [Aliexpress](https://s.click.aliexpress.com/e/_oFkTKZv) |
 | Kailh Low Profile Choc Switches | [Aliexpress](https://s.click.aliexpress.com/e/_opeXaZt) |
 | WASD Keycaps | [Amazon](https://amzn.to/42BwSVh) |
+
  <br>
 
-For firmware please refer to [GP2040-CE](https://gp2040-ce.info/). Under downloads, find Flatbox Rev5 and download the firmware. You may need to remap the home and share buttons. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+For firmware please refer to [GP2040-CE](https://gp2040-ce.info/). Under downloads, find Flatbox Rev5 and download the firmware. You may need to remap the home and share buttons.
